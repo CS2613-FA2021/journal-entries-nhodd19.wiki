@@ -2,3 +2,5 @@
 
 
 ## [Python](https://github.com/CS2613-FA2021/journal-entries-nhodd19/wiki/Python)
+
+## [JavaScript](https://github.com/CS2613-FA2021/journal-entries-nhodd19/wiki/JavaScript)
