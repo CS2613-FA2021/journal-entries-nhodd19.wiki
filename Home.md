@@ -1,3 +1,3 @@
-Welcome Nick's Journal wiki!
+# Welcome Nick's Journal wiki!
 
 
