@@ -10,7 +10,7 @@ they should be separated by `_`
 ### - Initializing variables
 Since python is dynamically typed you don't have to initialize variables with a type <br /> they are automatically assigned one at runtime
 > `age = 10`
-### - Functions
+### - Function Indentation
 Functions are a structured a lot different than other programming languages. <br />
 instead of using {} to encapsulate specific statements, python uses indentation and colons. 
 ```
