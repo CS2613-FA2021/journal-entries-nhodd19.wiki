@@ -14,7 +14,32 @@
 > One line comments: `// this is a single line comment` <br />
 > Multiple line comments: `/* this used for a multi line comment */`
 
-### 
+### Functions
+
+Functions in JavaScript are defined in two distinct ways.
+
+1. Typical function
+
+```
+function synchronousSum(arr){
+    let sum = 0;
+
+  for (let i = 0; i < arr.length; i++) {
+    for (let j = 0; j < arr[i].length; j++) {
+      sum = sum + arr[i][j]
+    }
+  }
+  return sum
+}
+```
+2. Arrow function
+
+```
+ let a = 4;
+let b = 2;
+() => a + b + 100;
+```
+
 ## Supported Paradigms
 * 
 * 
