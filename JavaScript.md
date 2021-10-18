@@ -35,16 +35,41 @@ function synchronousSum(arr){
 2. Arrow function
 
 ```
- let a = 4;
+let a = 4;
 let b = 2;
 () => a + b + 100;
 ```
 
-## Supported Paradigms
-* 
-* 
-* 
 ## Data Structures and Libraries
+### Primitive data types
+1. <ins>String</ins>: JavaScript's String type is used to represent textual data. Each element in the String <br /> occupies a position in the String. The length of a String is the number of elements in it. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;can be denoted
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"hello my name is Nick"` &nbsp; or &nbsp;
+`'hello my name is Nick'`
+
+2. <ins>Boolean</ins>: Logical operator in JavaScript is denoted by `True` and `False`. <br /> 
+ Everything that is undefined or zero equates to being `False` and everything with a value equates to being `True`
+
+
+3. <ins>Number</ins>: Unlike most other programming languages, there is no specific primitive <br />  data type for different types of numbers like, integer, double, float etc. 
+
+4. <ins>Undefined</ins>: A variable that has not been assigned a value is given 
+
+### Data Structures
+
+* <ins>Linked List in JavaScript</ins>:
+
+### Libraries
+
+- Generally speaking, JavaScript libraries are collections of prewritten code snippets that can  <br /> be used and reused to perform common JavaScript functions. <br />
+- There are many Javascript libraries but ones list are most used <br />
+
+1. <ins>React JS</ins>: JS is a web component-based library and an open source JavaSscript framework <br /> that helps developers design simple views for each state of the JavaScript application
+2. <ins>JQuery</ins>: Query is a JavaScript library designed to simplify HTML DOM tree traversal and manipulation
+
+## Supported Paradigms
 * 
 * 
 * 
