@@ -40,6 +40,8 @@ let b = 2;
 () => a + b + 100;
 ```
 
+***
+
 ## Data Structures and Libraries
 ### Primitive data types
 1. <ins>String</ins>: JavaScript's String type is used to represent textual data. Each element in the String <br /> occupies a position in the String. The length of a String is the number of elements in it. 
@@ -69,10 +71,38 @@ let b = 2;
 1. <ins>React JS</ins>: JS is a web component-based library and an open source JavaSscript framework <br /> that helps developers design simple views for each state of the JavaScript application
 2. <ins>JQuery</ins>: Query is a JavaScript library designed to simplify HTML DOM tree traversal and manipulation
 
+***
+
 ## Supported Paradigms
-* 
-* 
-* 
+### Functional Programming
+> - Functional programming is a way of thinking about software construction by creating pure functions <br />
+> - A function is called pure function if it always returns the same result for same argument values <br /> and it has no side effects like modifying an argument.
+>```
+>def add(x,y):
+>    return x + y
+>```
+
+### Object Oriented Programming
+> - JavaScript is a prototype based object oriented language, which means it doesn't have classes <br /> rather, it defines behaviours using constructor function and then reuse it using the prototype. 
+>```
+>class Dog {
+>   constructor(name, weight, numDays) {
+>      this._name = name;
+>       this._weight = weight;
+>       this._numDays = numDays;
+>     }
+>     get name(){
+>         return this._name;
+>     }
+>     get weight(){
+>         return this._weight;
+>     }
+>     get numDays(){
+>         return this._numDays;
+>     }
+>   }
+>```
+
 ## Under the Hood
 * 
 * 
