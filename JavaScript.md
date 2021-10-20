@@ -78,8 +78,9 @@ let b = 2;
 > - Functional programming is a way of thinking about software construction by creating pure functions <br />
 > - A function is called pure function if it always returns the same result for same argument values <br /> and it has no side effects like modifying an argument.
 >```
->def add(x,y):
->    return x + y
+>function add(x,y){
+>    return x + y;
+>}
 >```
 
 ### Object Oriented Programming
