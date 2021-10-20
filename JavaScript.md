@@ -105,6 +105,14 @@ let b = 2;
 >```
 
 ## Under the Hood
-* 
-* 
-* 
+
+* JavaScript is an interpreted language that uses **'Just in time compilation'**. 
+### First-class functions
+* It is also an object-oriented language with first-class functions.
+* <ins>First class functions</ins>: Are functions that are treated like any other variable.<br /> Which means it can be passed as an argument to other functions and can be assigned to a variable as a value.
+
+
+***
+
+# Pros and Cons
+
