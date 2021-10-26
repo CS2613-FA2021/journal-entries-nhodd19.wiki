@@ -51,11 +51,11 @@ let b = 2;
 
 * For example this is what a typical Jest test would look like. <br />
 within test, the purpose of the test is put in to tell the reader what it actually does.<br /> Then an assertion is made to check if the functionality works as expected.
-```
-test('adds 1 + 2 to equal 3', () => {
-    expect(sum(5, 10)).toBe(15);
-  });
-```
+>```
+>test('adds 1 + 2 to equal 3', () => {
+>    expect(sum(5, 10)).toBe(15);
+>  });
+>```
 
 ***
 
