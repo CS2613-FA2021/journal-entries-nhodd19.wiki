@@ -39,6 +39,23 @@ let a = 4;
 let b = 2;
 () => a + b + 100;
 ```
+## Testing
+* JavaScript has functionality for you to implement a variety of testing frameworks based on your needs as a programmer or business.
+<br /> Whether it be unit, integration, or e2e testing, there is a framework for everyone.
+* A few of the most common frameworks include 
+> 1. Jest
+> 2. Jasmine
+> 3. Mocha
+
+* All testing frameworks are essentially laid out the same but the differences come with the syntax.
+
+* For example this is what a typical Jest test would look like. <br />
+within test, the purpose of the test is put in to tell the reader what it actually does.<br /> Then an assertion is made to check if the functionality works as expected.
+```
+test('adds 1 + 2 to equal 3', () => {
+    expect(sum(5, 10)).toBe(15);
+  });
+```
 
 ***
 
