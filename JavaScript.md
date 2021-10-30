@@ -20,7 +20,7 @@ Functions in JavaScript are defined in two distinct ways.
 
 1. Typical function
 
-```
+```JavaScript
 function synchronousSum(arr){
     let sum = 0;
 
@@ -34,7 +34,7 @@ function synchronousSum(arr){
 ```
 2. Arrow function
 
-```
+```JavaScript
 let a = 4;
 let b = 2;
 () => a + b + 100;
@@ -51,7 +51,7 @@ let b = 2;
 
 * For example this is what a typical Jest test would look like. <br />
 within test, the purpose of the test is put in to tell the reader what it actually does.<br /> Then an assertion is made to check if the functionality works as expected.
->```
+>```JavaScript
 >test('adds 1 + 2 to equal 3', () => {
 >    expect(sum(5, 10)).toBe(15);
 >  });
@@ -78,7 +78,22 @@ within test, the purpose of the test is put in to tell the reader what it actual
 
 ### Data Structures
 
-* <ins>Linked List in JavaScript</ins>:
+* JavaScript includes functionality for all of the normal data structures you would see in other programming languages.<br />
+For example: Arrays, Stacks, Queues, linked lists, trees etc.
+
+><ins>Arrays</ins>
+> * You can define arrays by inserting the values initially 
+>```JavaScript
+>let movies = ["A Clockwork Orange", "The Shining", "Full Metal Jacket"];
+>```
+> * Or you can declare an array and insert elements based on the index
+>```JavaScript
+>let movies = [];
+> movies[0]= "A Clockwork Orange";
+> movies[1]= "The Shining";
+> movies[2]= "Full Metal Jacket";
+>```
+> > 
 
 ### Libraries
 
@@ -94,7 +109,7 @@ within test, the purpose of the test is put in to tell the reader what it actual
 ### Functional Programming
 > - Functional programming is a way of thinking about software construction by creating pure functions <br />
 > - A function is called pure function if it always returns the same result for same argument values <br /> and it has no side effects like modifying an argument.
->```
+>```JavaScript
 >function add(x,y){
 >    return x + y;
 >}
@@ -102,7 +117,7 @@ within test, the purpose of the test is put in to tell the reader what it actual
 
 ### Object Oriented Programming
 > - JavaScript is a prototype based object oriented language, which means it doesn't have classes <br /> rather, it defines behaviours using constructor function and then reuse it using the prototype. 
->```
+>```JavaScript
 >class Dog {
 >   constructor(name, weight, numDays) {
 >      this._name = name;
@@ -120,10 +135,26 @@ within test, the purpose of the test is put in to tell the reader what it actual
 >     }
 >   }
 >```
+### Asynchronous Programming
+
+> * Asynchronous Programming was devised to alleviate the time from which an API call is made to it actually returning a value. <br />
+> This is style of programming is very important for apps or websites to load screens.
+
+***
 
 ## Under the Hood
 
+### Language Type
+
+* JavaScript is similar to Python in the sense that it is a dynamic scripting language <br />
+A scripting language is a program that gets translated into machine-level code and executed <br />in a run-time environment by what is called an interpreter.
+
+
+### Just In Time Compilation
 * JavaScript is an interpreted language that uses **'Just in time compilation'**. 
+
+> Just in time compilation combines the best from interpretation and compilation. <br />The program is not compiled all at once like some other the other languages like Java, it gets compiled as it executes.
+
 ### First-class functions
 * It is also an object-oriented language with first-class functions.
 * <ins>First class functions</ins>: Are functions that are treated like any other variable.<br /> Which means it can be passed as an argument to other functions and can be assigned to a variable as a value.
@@ -131,5 +162,26 @@ within test, the purpose of the test is put in to tell the reader what it actual
 
 ***
 
-# Pros and Cons
+# References
 
+### Syntax & Semantics
+
+* [Variables](https://www.w3schools.com/js/js_variables.asp) <br />
+* [Comments](https://www.w3schools.com/js/js_comments.asp) <br />
+* [Functions](https://www.w3schools.com/js/js_functions.asp)
+
+### Data Structures and Libraries
+
+* [Data types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures) <br />
+* [Data Structures](https://www.w3schools.com/js/js_arrays.asp)
+* [Libraries](https://kinsta.com/blog/javascript-libraries/)
+
+### Supported Paradigms
+
+* [Paradigms](https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb)
+* [Asynchronous programming](https://www.bmc.com/blogs/asynchronous-programming/)
+
+### Under the Hood
+
+* [Just in Time Compilation](https://www.freecodecamp.org/news/just-in-time-compilation-explained/)
+[First Class Functions](https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function)
