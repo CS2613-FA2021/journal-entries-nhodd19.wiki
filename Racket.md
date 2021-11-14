@@ -1,7 +1,7 @@
 ## Syntax & Semantics
 
 ### Variables
-* To do anything in Racket you have to define a function for what you want to do. Unlike most other programming languages<br />  you have to define a function to define a variable.
+* To do anything in Racket you have to define a function for what you want to do. <br />Unlike most other programming languages you have to define a function to define a variable.
 
 > ```racket
 > (define variableName (10))
