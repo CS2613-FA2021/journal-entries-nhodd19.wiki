@@ -203,16 +203,34 @@ consists of sequential commands for the computer to perform.
 
 ## Under the Hood
 
+### Interpretation
+> * like Python, Matlab is an interpreted language. This means that Matlab code is not compiled into machine code.<br/>
+ Interpretation in one step only but since it is not compiled it makes programs run a lot slower. Matlab is interpreted at run-time. 
+
+### Memory
+> * Matlab is very large and a Minimum of 4 GB RAM per MATLAB worker is recommended. If you don't have much space on your computer <br/> 
+buckle up for a laggy experience. This is something that is not ideal for most users.
+>
+> * Memory requirements differ for MATLAB data types. When you assign an array to a variable, MATLAB allocates a contiguous block of memory and stores the array data in that block. MATLAB also stores metadata about the array, like its class and dimensions in what's called a header.<br/>
+When you add a new element to an array MATLAB expands the array in memory to keep it contiguous. this typically happens by finding a new block of memory that is big enough to hold the new array.
 
 ## References
 
 ### Syntax & Semantics
-
+> * [Comments](https://www.mathworks.com/help/matlab/matlab_prog/comments.html)
+> * [Scripts](https://www.mathworks.com/help/matlab/learn_matlab/scripts.html)
+> * [Functions](https://www.mathworks.com/help/matlab/ref/function.html)
+> * [Conditionals](https://www.mathworks.com/help/matlab/matlab_prog/conditional-statements.html)
+> * [Looping](https://www.mathworks.com/help/matlab/ref/for.html)
 
 ### Data Structures and Libraries
-
+> * [Data Types](https://www.mathworks.com/help/matlab/data-types.html)
+> * [Data Structures](https://www.mathworks.com/help/matlab/structures.html)
+> * [Libraries](https://www.mathworks.com/help/simulink/gui/libraries.html)
 
 ### Supported Paradigms
-
+> * https://en.wikipedia.org/wiki/MATLAB
 
 ### Under the Hood
+> * [Interpretation](https://www.mathworks.com/matlabcentral/answers/358105-is-matlab-a-compiler)
+> * [Memory](https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html)
