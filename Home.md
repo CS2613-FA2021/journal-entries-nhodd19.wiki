@@ -7,4 +7,4 @@
 
 ## [Racket](https://github.com/CS2613-FA2021/journal-entries-nhodd19/wiki/Racket)
 
-## [Matlab](https://github.com/CS2613-FA2021/journal-entries-nhodd19/wiki/Matlab-Octave)
+## [Matlab](https://github.com/CS2613-FA2021/journal-entries-nhodd19/wiki/Matlab)
