@@ -229,7 +229,7 @@ When you add a new element to an array MATLAB expands the array in memory to kee
 > * [Libraries](https://www.mathworks.com/help/simulink/gui/libraries.html)
 
 ### Supported Paradigms
-> * https://en.wikipedia.org/wiki/MATLAB
+> * [Supported Paradigms](https://en.wikipedia.org/wiki/MATLAB)
 
 ### Under the Hood
 > * [Interpretation](https://www.mathworks.com/matlabcentral/answers/358105-is-matlab-a-compiler)
